@@ -8,12 +8,19 @@ from sensor_msgs.msg import Temperature
 
 
 class TemperaturePublisher(Node):
-    """Simulates a temperature sensor and publishes one reading per second."""
+    """Simulates a temperature sensor and publishes readings on /temperature.
+
+    Parameters:
+        period_s (float): time between readings in seconds (default 1.0)
+    """
 
     def __init__(self):
         super().__init__('temperature_publisher')
+        self.declare_parameter('period_s', 1.0)
+        period = self.get_parameter('period_s').value
+
         self.publisher_ = self.create_publisher(Temperature, 'temperature', 10)
-        self.timer = self.create_timer(1.0, self.publish_temperature)
+        self.timer = self.create_timer(period, self.publish_temperature)
         self.t = 0.0
 
     def publish_temperature(self):
