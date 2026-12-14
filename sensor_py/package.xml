@@ -4,7 +4,7 @@
   <name>sensor_py</name>
   <version>0.0.0</version>
   <description>Simulated temperature sensor and fan controller (ROS 2, Python)</description>
-  <maintainer email="12345678+Akshayjs003@users.noreply.github.com">Akshay Prakash J S</maintainer>
+  <maintainer email="133221320+Akshayjs003@users.noreply.github.com">Akshay Prakash J S</maintainer>
   <license>MIT</license>
 
   <depend>rclpy</depend>

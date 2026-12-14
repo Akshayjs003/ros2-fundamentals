@@ -14,7 +14,7 @@ setup(
     install_requires=['setuptools'],
     zip_safe=True,
     maintainer='Akshay Prakash J S',
-    maintainer_email='12345678+Akshayjs003@users.noreply.github.com',
+    maintainer_email='133221320+Akshayjs003@users.noreply.github.com',
     description='Simulated temperature sensor and fan controller (ROS 2, Python)',
     license='MIT',
     extras_require={
