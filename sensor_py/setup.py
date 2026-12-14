@@ -13,9 +13,9 @@ setup(
     ],
     install_requires=['setuptools'],
     zip_safe=True,
-    maintainer='neo',
-    maintainer_email='YOUR-NOREPLY-ADDRESS',
-    description='TODO: Package description',
+    maintainer='Akshay Prakash J S',
+    maintainer_email='12345678+Akshayjs003@users.noreply.github.com',
+    description='Simulated temperature sensor and fan controller (ROS 2, Python)',
     license='MIT',
     extras_require={
         'test': [
@@ -24,7 +24,8 @@ setup(
     },
     entry_points={
         'console_scripts': [
-            'temperature_publisher = sensor_py.temperature_publisher:main'
+            'temperature_publisher = sensor_py.temperature_publisher:main',
+            'fan_controller = sensor_py.fan_controller:main',
         ],
     },
 )
