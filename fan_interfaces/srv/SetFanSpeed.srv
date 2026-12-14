@@ -1,0 +1,6 @@
+# Request: desired fan speed in percent (0-100)
+int32 speed_percent
+---
+# Response
+bool success
+string message
